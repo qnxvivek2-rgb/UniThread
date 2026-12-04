@@ -448,3 +448,15 @@ ol.tree li::before{width:10px}
 .qr-link:hover{color:#16733D;text-decoration:underline}
 @media (max-width:600px){.qr-card{flex-direction:column;text-align:center}.qr-img{width:170px;height:170px}}
 .form label{min-width:0}.form input{width:100%;min-width:0;box-sizing:border-box}
+
+/* full About Us on the homepage */
+.home-about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:72px}
+.home-about-part{margin-top:64px}
+.ha-title{font-size:clamp(24px,3vw,32px);line-height:1.15}
+.home-about .ab-card,.home-about .ab-why{background:var(--bg)}
+.home-about .ab-step{background:var(--bg)}
+.ha-cta{margin-top:56px;background:var(--navy);color:#fff;border-radius:28px;padding:36px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between}
+.ha-cta>div:first-child{flex:1 1 420px;min-width:0}
+.ha-cta h3{font-size:clamp(24px,3vw,32px);line-height:1.15}
+.ha-cta p{margin:12px 0 0;color:var(--soft);font-size:16px;line-height:1.6}
+.ha-cta-btns{display:flex;flex-wrap:wrap;gap:12px}
