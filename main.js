@@ -12,14 +12,15 @@
     });
   }
 
-  // Hero slider
+  // Hero slider (homepage only)
+  if (document.getElementById('s-img')) (function () {
   var slides = [
-    { eyebrow: 'Premium Collection 2026 · Made in Varanasi', title: 'The Identity of', accent: 'Every Institution.', text: 'Complete uniform solutions for schools, colleges and institutions — uniforms, sportswear, winterwear and accessories in your colours, with your logo.', img: 'images/hero.webp', alt: 'Yellow and navy polo T-shirt with navy school shorts', tag: 'Sunshine Navy Set', sub: 'Polo T-shirt + Shorts' },
-    { eyebrow: 'Sportswear', title: 'Bold house colours,', accent: 'built to play.', text: 'House T-shirts in red, blue, green and yellow, track suits, lowers and sports-day tees — coordinated with matching shorts.', img: 'images/sport.webp', alt: 'Sky blue sport T-shirt with navy shorts', tag: 'Sky Navy Sport Set', sub: 'Sport T-shirt + Shorts' },
-    { eyebrow: 'Formal Wear', title: 'Smart every day,', accent: 'term after term.', text: 'Shirts, trousers and blazers with contrast collars, cuffs and piping — durable uniform-grade fabric with neat finishing.', img: 'images/formal.webp', alt: 'Pink formal shirt with navy pants', tag: 'Pink Navy Formal Set', sub: 'Full-sleeve Shirt + Formal Pants' },
-    { eyebrow: 'Girls Wear', title: 'Pleats, checks', accent: '& classic suits.', text: 'Pleated skirts, frocks, salwar suits with dupatta, shirts and scarves — designed for comfort through the school day.', img: 'images/girls.webp', alt: 'Yellow checked shirt with multicolour pleated skirt', tag: 'Girls Heritage Plaid Set', sub: 'Checked Shirt + Pleated Skirt' },
-    { eyebrow: 'Junior School', title: 'Cheerful sets for', accent: 'little learners.', text: 'Bright checked shirts with clean shorts — easy to wear and made to last the whole year.', img: 'images/junior.webp', alt: 'Yellow checked shirt with blue shorts', tag: 'Yellow Check Junior Set', sub: 'Checked Shirt + Shorts' },
-    { eyebrow: 'Shirt & Pant Collection', title: '42 complete sets,', accent: 'your colours.', text: 'Choose from 42 coordinated shirt-and-pant designs — every one customisable in fabric, colour, trims and school logo.', img: 'images/vt4.webp', alt: 'Checked shirt with bottle-green pant', tag: 'Shirt & Pant Sets', sub: 'Custom fabric, colour & logo' }
+    { eyebrow: 'Premium Collection 2026 · Made in Varanasi', title: 'The Identity of', accent: 'Every Institution.', text: 'Complete uniform solutions for schools, colleges and institutions — uniforms, sportswear, winterwear and accessories in your colours, with your logo.', img: '/images/hero.webp', alt: 'Yellow and navy polo T-shirt with navy school shorts', tag: 'Sunshine Navy Set', sub: 'Polo T-shirt + Shorts' },
+    { eyebrow: 'Sportswear', title: 'Bold house colours,', accent: 'built to play.', text: 'House T-shirts in red, blue, green and yellow, track suits, lowers and sports-day tees — coordinated with matching shorts.', img: '/images/sport.webp', alt: 'Sky blue sport T-shirt with navy shorts', tag: 'Sky Navy Sport Set', sub: 'Sport T-shirt + Shorts' },
+    { eyebrow: 'Formal Wear', title: 'Smart every day,', accent: 'term after term.', text: 'Shirts, trousers and blazers with contrast collars, cuffs and piping — durable uniform-grade fabric with neat finishing.', img: '/images/formal.webp', alt: 'Pink formal shirt with navy pants', tag: 'Pink Navy Formal Set', sub: 'Full-sleeve Shirt + Formal Pants' },
+    { eyebrow: 'Girls Wear', title: 'Pleats, checks', accent: '& classic suits.', text: 'Pleated skirts, frocks, salwar suits with dupatta, shirts and scarves — designed for comfort through the school day.', img: '/images/girls.webp', alt: 'Yellow checked shirt with multicolour pleated skirt', tag: 'Girls Heritage Plaid Set', sub: 'Checked Shirt + Pleated Skirt' },
+    { eyebrow: 'Junior School', title: 'Cheerful sets for', accent: 'little learners.', text: 'Bright checked shirts with clean shorts — easy to wear and made to last the whole year.', img: '/images/junior.webp', alt: 'Yellow checked shirt with blue shorts', tag: 'Yellow Check Junior Set', sub: 'Checked Shirt + Shorts' },
+    { eyebrow: 'Shirt & Pant Collection', title: '42 complete sets,', accent: 'your colours.', text: 'Choose from 42 coordinated shirt-and-pant designs — every one customisable in fabric, colour, trims and school logo.', img: '/images/vt4.webp', alt: 'Checked shirt with bottle-green pant', tag: 'Shirt & Pant Sets', sub: 'Custom fabric, colour & logo' }
   ];
   slides.forEach(function (s) { var i = new Image(); i.src = s.img; });
   var el = {
@@ -61,6 +62,7 @@
   document.getElementById('s-prev').addEventListener('click', function () { show(cur - 1, true); });
   document.getElementById('s-next').addEventListener('click', function () { show(cur + 1, true); });
   show(0); start();
+  })();
 
   // Product filter tabs
   var tabs = document.querySelectorAll('.tab');
@@ -76,8 +78,8 @@
   // Floating help bubble
   var bubble = document.getElementById('bubble');
   var closeBtn = document.getElementById('bubble-close');
-  try { if (sessionStorage.getItem('ut-bubble') === 'closed') bubble.remove(); } catch (e) {}
-  if (closeBtn) closeBtn.addEventListener('click', function () {
+  try { if (bubble && sessionStorage.getItem('ut-bubble') === 'closed') bubble.remove(); } catch (e) {}
+  if (bubble && closeBtn) closeBtn.addEventListener('click', function () {
     bubble.remove();
     try { sessionStorage.setItem('ut-bubble', 'closed'); } catch (e) {}
   });
@@ -97,5 +99,5 @@
     document.getElementById('form-msg').textContent = 'Thank you! WhatsApp has opened with your details — just press send.';
   });
 
-  document.getElementById('year').textContent = new Date().getFullYear();
+  var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
 })();

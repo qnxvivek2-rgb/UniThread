@@ -4,12 +4,15 @@ Website for **UniThread – Institutional Apparel Co.** (a brand of Gaharwar Man
 Live domain: https://unithread.in
 
 ## What's here
-Static homepage (HTML, CSS, vanilla JS). No build step.
+Static site (HTML, CSS, vanilla JS). No build step.
+
+Pages: `/` (home), `/schools`, `/colleges`, `/workwear` — each category page lists product categories with photos, item lists and quote buttons. Brochure PDF: `/brochure/UniThread-Brochure.pdf`.
 
 - `index.html` – homepage (hero slider, about, collections, product filter, customisation, ordering process, testimonials, enquiry form)
 - `styles.css` – all styles (responsive: desktop, tablet, mobile)
 - `main.js` – slider, product filter, mobile menu, floating WhatsApp/call buttons, enquiry form → WhatsApp
-- `images/` – product photos (WebP), logo, social preview image
+- `schools.html`, `colleges.html`, `workwear.html` – category pages
+- `images/` – product photos (WebP), logo, social preview image; `images/cat/` – category photos from the brochure
 - `robots.txt`, `sitemap.xml` – SEO
 - `vercel.json` – caching and security headers
 
