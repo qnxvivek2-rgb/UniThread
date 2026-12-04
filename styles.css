@@ -396,3 +396,35 @@ ol.tree li::before{width:10px}
 .about-copy p.about-tagline{margin-top:20px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;color:var(--navy)}
 .about-tagline span{color:var(--gold-text)}
 @media (max-width:900px){.about-media{position:static}}
+.about-copy p.about-sub{margin-top:8px;font-weight:600;color:var(--gold-text);font-size:15px}
+
+/* ---------- About page ---------- */
+.ab-intro{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.ab-intro-text{flex:1 1 520px;min-width:0}
+.ab-intro-text p{margin:16px 0 0;font-size:17px;line-height:1.75;color:var(--muted)}
+.ab-intro-text p.ab-lead{margin-top:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,2.6vw,28px);line-height:1.35;color:var(--navy);font-weight:600}
+.ab-founder{flex:0 1 300px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;text-align:center}
+.ab-founder img{width:200px;height:auto;margin:0 auto 14px}
+.ab-founder strong{display:block;font-family:'Space Grotesk',sans-serif;font-size:22px}
+.ab-founder span{display:block;font-size:14px;color:var(--gold-text);font-weight:600;margin-top:4px}
+.ab-founder span.ab-founder-co{color:var(--muted);font-weight:500}
+.ab-mission{background:var(--navy);color:#fff}
+.ab-mission .wrap{padding-top:72px;padding-bottom:72px;max-width:1000px}
+.ab-mission-text{margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,3vw,32px);line-height:1.4;font-weight:500}
+.ab-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.ab-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.ab-card h3,.ab-why h3,.ab-step h3{font-size:19px;line-height:1.25}
+.ab-card p,.ab-why p,.ab-step p{margin:8px 0 0;font-size:15px;line-height:1.6;color:var(--muted)}
+.ab-ic{width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--gold);display:inline-flex;align-items:center;justify-content:center;flex:none;margin-bottom:14px}
+.ab-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.ab-step{display:flex;gap:18px;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:22px}
+.ab-step-n{flex:none;width:52px;height:52px;border-radius:14px;background:var(--gold);color:var(--navy);font:700 20px/52px 'Space Grotesk',sans-serif;text-align:center}
+.ab-whys{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.ab-why{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
+.ab-why .ab-ic{margin-bottom:0}
+
+/* ---------- Same look for every category section (white section, beige item boxes) ---------- */
+.cat,.cat.alt{background:#fff;border-top:1px solid var(--line);border-bottom:0}
+.cat-group,.cat.alt .cat-group{background:var(--bg)}
+.cat-list li,.cat.alt .cat-list li{background:var(--bg)}
+.cat-fig,.cat.alt .cat-fig{background:var(--bg)}
