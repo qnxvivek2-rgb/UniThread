@@ -294,3 +294,29 @@ footer{background:var(--navy-2);color:var(--soft)}
 .founder-copy>p:not(.eyebrow):not(.founder-role){margin:18px 0 0;font-size:17px;line-height:1.7;color:var(--muted);max-width:620px}
 .founder-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 @media (max-width:600px){.founder{padding:28px;gap:28px;justify-content:center;text-align:center}.founder-photo{width:220px}.founder-ctas{justify-content:center}}
+
+/* category item trees (summer / winter groups) */
+.cat-info{position:static;max-width:540px}
+.cat-groups{display:grid;gap:16px;margin:4px 0 26px}
+.cat-group{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px;scroll-margin-top:150px}
+.cat.alt .cat-group{background:var(--bg)}
+.group-title{display:flex;align-items:center;gap:10px;font-size:19px;margin-bottom:12px}
+.group-icon{width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--gold);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.tree{list-style:none;margin:0 0 0 17px;padding:0 0 0 22px;border-left:2px solid var(--line)}
+.tree li{position:relative;padding:7px 0;font-size:15px;line-height:1.45}
+.tree li::before{content:"";position:absolute;left:-22px;top:17px;width:14px;height:2px;background:var(--line)}
+.tree li::after{content:"";position:absolute;left:-10px;top:14px;width:8px;height:8px;border-radius:50%;background:var(--gold)}
+ol.tree{counter-reset:it}
+ol.tree li{counter-increment:it}
+ol.tree li::after{content:counter(it);width:20px;height:20px;left:-16px;top:7px;font:700 11px/20px Inter,sans-serif;text-align:center;color:var(--navy)}
+ol.tree li::before{width:6px}
+.item-name{font-weight:500}
+.opt-note{color:var(--muted);font-weight:400}
+.custom-tag{display:block;margin-top:4px;font-size:12px;font-weight:600;color:var(--gold-text)}
+.custom-tag::before{content:"✦ "}
+@media (min-width:1100px){.cat-row{flex-wrap:nowrap}.cat-info{flex:0 0 500px}}
+.tree li{padding-left:12px}
+ol.tree li{padding-left:22px}
+ol.tree li::after{left:-11px}
+ol.tree li::before{width:10px}
+.custom-tag{margin-top:3px}
