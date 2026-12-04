@@ -12,6 +12,24 @@
     });
   }
 
+
+  // Category dropdowns in the menu
+  document.querySelectorAll('.dd').forEach(function (dd) {
+    var btn = dd.querySelector('.dd-btn');
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = !dd.classList.contains('open');
+      document.querySelectorAll('.dd.open').forEach(function (o) { o.classList.remove('open'); o.querySelector('.dd-btn').setAttribute('aria-expanded', 'false'); });
+      if (open) { dd.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.dd')) document.querySelectorAll('.dd.open').forEach(function (o) { o.classList.remove('open'); o.querySelector('.dd-btn').setAttribute('aria-expanded', 'false'); });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') document.querySelectorAll('.dd.open').forEach(function (o) { o.classList.remove('open'); o.querySelector('.dd-btn').setAttribute('aria-expanded', 'false'); });
+  });
+
   // Hero slider (homepage only)
   if (document.getElementById('s-img')) (function () {
   var slides = [

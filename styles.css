@@ -254,3 +254,33 @@ footer{background:var(--navy-2);color:var(--soft)}
 @media (max-width:900px){.cat-info{position:static;max-width:none}.cat-nav{top:73px}}
 @media (max-width:600px){.cat{padding:56px 0}.cat-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.cat-gallery.one,.cat-gallery.fab{grid-template-columns:1fr}.page-hero-row{padding-top:32px;padding-bottom:48px}}
 @media (max-width:600px){.bubble{display:none}}
+
+/* category dropdowns in the menu */
+.dd{position:relative;display:flex;align-items:center;gap:2px}
+.dd-top{text-decoration:none}
+.dd-btn{width:28px;height:44px;border:0;background:transparent;cursor:pointer;color:var(--navy);display:flex;align-items:center;justify-content:center;padding:0;transition:transform .2s}
+.dd-menu{position:absolute;top:100%;left:-16px;min-width:240px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 40px rgba(15,30,61,.14);padding:8px;display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s,transform .18s,visibility .18s;z-index:60}
+.dd-menu::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
+.dd-menu a{padding:10px 14px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
+.dd-menu a:hover{background:var(--sand);color:var(--navy)}
+.dd-menu .dd-all{font-weight:700;color:var(--gold-text);border-bottom:1px solid var(--line);border-radius:10px 10px 0 0;margin-bottom:4px}
+@media (min-width:901px){
+  .dd:hover .dd-menu,.dd:focus-within .dd-menu,.dd.open .dd-menu{opacity:1;visibility:visible;transform:none}
+  .dd:hover .dd-btn,.dd.open .dd-btn{transform:rotate(180deg)}
+}
+@media (max-width:900px){
+  .nav{max-height:calc(100vh - 72px);overflow-y:auto}
+  .dd{flex-wrap:wrap;border-bottom:1px solid var(--line)}
+  .dd-top{flex:1;padding:14px 0;border-bottom:0!important}
+  .dd-btn{width:48px;height:48px}
+  .dd.open .dd-btn{transform:rotate(180deg)}
+  .dd-menu{position:static;flex-basis:100%;box-shadow:none;border:0;border-radius:0;padding:0 0 10px 12px;display:none;opacity:1;visibility:visible;transform:none;background:transparent;min-width:0}
+  .dd.open .dd-menu{display:flex}
+  .dd-menu a{padding:12px 8px;border-bottom:0!important}
+}
+.nav{gap:22px}
+.nav>a,.dd-top,.header-cta{white-space:nowrap}
+.header-social .soc{width:36px;height:36px}
+@media (max-width:1380px){.header-social{display:none}}
+@media (min-width:901px) and (max-width:1080px){.nav{gap:14px;font-size:14px}.header-cta{padding:0 18px;font-size:14px}}
+@media (min-width:901px){.nav{align-items:center}}
