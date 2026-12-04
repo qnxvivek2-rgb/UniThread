@@ -384,3 +384,15 @@ ol.tree li::before{width:10px}
 .cat-gallery.one,.cat-gallery.fabric{display:block;max-width:560px;width:100%}
 .cat-gallery.one .cat-fig div,.cat-gallery.fabric .cat-fig div{aspect-ratio:auto;height:auto;padding:20px}
 .cat-gallery.one .cat-fig img,.cat-gallery.fabric .cat-fig img{width:100%;height:auto;max-height:400px}
+
+/* About Us text */
+.about{align-items:flex-start}
+.about-media{position:sticky;top:110px}
+.about-copy p.about-lead{font-family:'Space Grotesk',sans-serif;font-size:21px;line-height:1.45;color:var(--navy);margin-top:18px}
+.mission{margin-top:24px;background:var(--navy);color:#fff;border-radius:20px;padding:22px 24px}
+.about-copy .mission p{margin:0;color:#fff}
+.about-copy .mission .mission-label{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.about-copy .mission .mission-text{margin-top:8px;font-family:'Space Grotesk',sans-serif;font-size:19px;line-height:1.45;font-weight:500}
+.about-copy p.about-tagline{margin-top:20px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:19px;color:var(--navy)}
+.about-tagline span{color:var(--gold-text)}
+@media (max-width:900px){.about-media{position:static}}
