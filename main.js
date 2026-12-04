@@ -30,6 +30,58 @@
     if (e.key === 'Escape') document.querySelectorAll('.dd.open').forEach(function (o) { o.classList.remove('open'); o.querySelector('.dd-btn').setAttribute('aria-expanded', 'false'); });
   });
 
+
+  // Item photo pop-up (Schools > Boys Wear items)
+  var modal = document.getElementById('item-modal');
+  if (modal && modal.showModal) {
+    var mImg = document.getElementById('im-img'), mMedia = modal.querySelector('.im-media');
+    var mTitle = document.getElementById('im-title'), mGroup = document.getElementById('im-group');
+    var mWa = document.getElementById('im-wa'), mThumbs = document.getElementById('im-thumbs');
+    var switcher = document.createElement('div'); switcher.className = 'im-switch';
+    modal.querySelector('.im-body').insertBefore(switcher, modal.querySelector('.im-note').nextSibling);
+    function openItem(btn) {
+      var name = btn.getAttribute('data-item');
+      var imgs = (btn.getAttribute('data-imgs') || '').split(',').filter(Boolean);
+      mTitle.textContent = name;
+      mGroup.textContent = btn.getAttribute('data-group');
+      mWa.href = 'https://wa.me/919194225001?text=' + encodeURIComponent('Hello UniThread, I would like details and a quote for: ' + name + ' (' + btn.getAttribute('data-group') + ')');
+      switcher.innerHTML = '';
+      function show(i) {
+        mImg.src = imgs[i]; mImg.alt = name;
+        Array.prototype.forEach.call(switcher.children, function (b, k) { b.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
+      }
+      if (imgs.length) {
+        mMedia.classList.remove('empty');
+        if (imgs.length > 1) imgs.forEach(function (src, i) {
+          var b = document.createElement('button'); b.type = 'button';
+          b.setAttribute('aria-label', 'Show photo ' + (i + 1) + ' of ' + name);
+          var t = document.createElement('img'); t.src = src; t.alt = ''; b.appendChild(t);
+          b.addEventListener('click', function () { show(i); });
+          switcher.appendChild(b);
+        });
+        show(0);
+      } else {
+        mMedia.classList.add('empty'); mImg.removeAttribute('src'); mImg.alt = '';
+      }
+      if (!modal.open) modal.showModal();
+    }
+    document.querySelectorAll('.item-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () { openItem(btn); });
+    });
+    modal.querySelector('.im-close').addEventListener('click', function () { modal.close(); });
+    modal.addEventListener('click', function (e) { if (e.target === modal) modal.close(); });
+    function fromHash() {
+      if (location.hash.indexOf('#item-') !== 0) return;
+      var li = document.getElementById(location.hash.slice(1));
+      var btn = li && li.querySelector('.item-btn');
+      if (!btn) return;
+      li.classList.add('flash'); setTimeout(function () { li.classList.remove('flash'); }, 2500);
+      openItem(btn);
+    }
+    window.addEventListener('hashchange', fromHash);
+    fromHash();
+  }
+
   // Hero slider (homepage only)
   if (document.getElementById('s-img')) (function () {
   var slides = [
@@ -113,7 +165,7 @@
       'Phone: ' + encodeURIComponent(d.get('phone') || '') + '%0A' +
       'Quantity (sets): ' + encodeURIComponent(d.get('quantity') || '') + '%0A' +
       'Delivery city: ' + encodeURIComponent(d.get('city') || '');
-    window.open('https://wa.me/919889903000?text=' + msg, '_blank', 'noopener');
+    window.open('https://wa.me/919194225001?text=' + msg, '_blank', 'noopener');
     document.getElementById('form-msg').textContent = 'Thank you! WhatsApp has opened with your details — just press send.';
   });
 
