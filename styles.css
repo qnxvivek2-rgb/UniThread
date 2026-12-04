@@ -428,3 +428,9 @@ ol.tree li::before{width:10px}
 .cat-group,.cat.alt .cat-group{background:var(--bg)}
 .cat-list li,.cat.alt .cat-list li{background:var(--bg)}
 .cat-fig,.cat.alt .cat-fig{background:var(--bg)}
+
+/* white background for every category box (sections stay white) */
+.cat-group,.cat.alt .cat-group{background:#fff}
+.cat-list li,.cat.alt .cat-list li{background:var(--bg)}
+.cat-fig,.cat.alt .cat-fig{background:#fff}
+.item-btn:hover,.item-btn:focus-visible{background:var(--bg)}
