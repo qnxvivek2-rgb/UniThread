@@ -320,3 +320,21 @@ ol.tree li{padding-left:22px}
 ol.tree li::after{left:-11px}
 ol.tree li::before{width:10px}
 .custom-tag{margin-top:3px}
+
+/* sub-menus (Summer / Winter) inside category dropdowns */
+.dd-sub{position:relative;display:flex;flex-direction:column}
+.dd-sub>a{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.dd-sub-arrow{display:inline-flex;color:var(--muted)}
+.dd-submenu{display:flex;flex-direction:column}
+.dd-submenu a{font-size:14px}
+@media (min-width:901px){
+  .dd-submenu{position:absolute;left:100%;top:-8px;margin-left:6px;min-width:190px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(15,30,61,.14);padding:8px;opacity:0;visibility:hidden;transform:translateX(-6px);transition:opacity .15s,transform .15s,visibility .15s}
+  .dd-submenu::before{content:"";position:absolute;top:0;bottom:0;left:-10px;width:10px}
+  .dd-sub:hover>.dd-submenu,.dd-sub:focus-within>.dd-submenu{opacity:1;visibility:visible;transform:none}
+  .dd-sub:hover>a{background:var(--sand)}
+}
+@media (max-width:900px){
+  .dd-sub-arrow{display:none}
+  .dd-submenu{padding-left:16px;border-left:2px solid var(--line);margin:0 0 6px 10px}
+  .dd-submenu a{padding:9px 8px;color:var(--muted)}
+}
