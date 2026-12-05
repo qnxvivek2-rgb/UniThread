@@ -471,3 +471,42 @@ ol.tree li::before{width:10px}
 .fd-copy h2+.fd-role{margin-top:12px}
 @media (max-width:900px){.fd-photo{position:static;flex-basis:220px;margin:0 auto}.fd-full{padding:28px}}
 .founder-copy .founder-role{line-height:1.6}
+
+/* Pant & customization options */
+.cz-row{display:flex;flex-wrap:wrap;gap:40px;align-items:center;margin-top:36px}
+.cz-product{flex:0 1 380px;margin:0;background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 14px 30px rgba(15,30,61,.08);text-align:center}
+.cz-product div{background:var(--bg);border-radius:16px;display:flex;align-items:center;justify-content:center;padding:20px;height:380px}
+.cz-product img{max-height:100%;width:auto;object-fit:contain}
+.cz-product figcaption{margin-top:18px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;letter-spacing:.06em;text-transform:uppercase}
+.cz-list{flex:1 1 380px;min-width:0;list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.cz-list li{display:flex;gap:18px;align-items:flex-start}
+.cz-n{flex:none;width:52px;height:52px;border-radius:50%;background:#C8202F;color:#fff;font:700 15px/52px 'Space Grotesk',sans-serif;text-align:center}
+.cz-n.alt{background:var(--navy)}
+.cz-list h3{font-size:19px;letter-spacing:.04em;text-transform:uppercase}
+.cz-list p{margin:4px 0 0;font-size:15px;line-height:1.55;color:var(--muted)}
+.quality{margin-top:44px;background:var(--navy);color:#fff;border-radius:24px;padding:32px 36px}
+.quality h3{font-size:24px;letter-spacing:.04em;text-transform:uppercase}
+.quality ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px 32px}
+.quality li{position:relative;padding-left:22px;font-size:16px;color:var(--soft)}
+.quality li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:50%;background:#E23B4A}
+.moq-line{margin:28px 0 0;padding-top:16px;border-top:1px solid var(--line);text-align:center;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+/* Ordering process with steps + card */
+.op-row{display:flex;flex-wrap:wrap;gap:48px;align-items:center;margin-top:40px}
+.op-steps{flex:1 1 440px;min-width:0;list-style:none;margin:0;padding:0;position:relative}
+.op-steps::before{content:"";position:absolute;left:25px;top:30px;bottom:30px;width:2px;background:#2A3A63}
+.op-steps li{position:relative;display:flex;gap:22px;align-items:flex-start;padding:14px 0}
+.op-n{flex:none;width:52px;height:52px;border-radius:50%;background:#C8202F;color:#fff;font:700 20px/52px 'Space Grotesk',sans-serif;text-align:center;position:relative;z-index:1;box-shadow:0 0 0 6px var(--navy)}
+.op-n.alt{background:#fff;color:var(--navy)}
+.op-steps h3{font-size:19px;letter-spacing:.04em;text-transform:uppercase}
+.op-steps p{margin:6px 0 0;font-size:15px;line-height:1.55;color:var(--soft)}
+.op-card{flex:0 1 340px;background:#F2F4F8;color:var(--navy);border-radius:24px;padding:24px;text-align:center}
+.op-img{background:#fff;border-radius:16px;height:300px;display:flex;align-items:center;justify-content:center;padding:16px}
+.op-img img{max-height:100%;width:auto}
+.op-logo{height:44px;width:auto;margin:18px auto 0}
+.op-card .op-title{margin:12px 0 0;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:20px;text-transform:uppercase;letter-spacing:.04em}
+.op-card .op-moq{margin:4px 0 0;font-weight:700;color:#C8202F;font-size:14px;letter-spacing:.06em}
+.op-btn{margin-top:16px;background:#C8202F;color:#fff;font-size:13px;letter-spacing:.06em;text-transform:uppercase;min-height:44px}
+.op-btn:hover{color:#fff}
+@media (max-width:600px){.cz-product div{height:300px}.quality{padding:24px}.op-card{flex-basis:100%}}
+.cz-product div{background:#fff}
