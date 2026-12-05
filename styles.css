@@ -549,3 +549,7 @@ ol.tree li::before{width:10px}
 /* Product cards: "Request quote" lines up at the bottom of every card */
 .card .body{flex:1;display:flex;flex-direction:column}
 .card .body .more{margin-top:auto;padding-top:12px;align-self:flex-start}
+
+/* Ordering process: proper top/bottom space inside the navy section */
+#process > .wrap{padding-top:88px;padding-bottom:96px}
+@media (max-width:700px){#process > .wrap{padding-top:64px;padding-bottom:64px}}
