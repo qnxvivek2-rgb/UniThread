@@ -540,3 +540,8 @@ ol.tree li::before{width:10px}
 .legal-card dl{display:grid;grid-template-columns:110px 1fr;gap:8px 16px;margin:0}
 .legal-card dt{font-weight:600;color:var(--navy)}.legal-card dd{margin:0}
 @media(max-width:560px){.legal-card dl{grid-template-columns:1fr}.legal-card dd{margin-bottom:8px}}
+
+/* Every category section: cream background (like Boys Wear) with white boxes */
+.cat,.cat.alt{background:var(--bg);border-top:1px solid var(--line);border-bottom:0}
+.cat-group,.cat.alt .cat-group,.cat-fig,.cat.alt .cat-fig{background:#fff}
+.cat-list li,.cat.alt .cat-list li{background:#fff}
