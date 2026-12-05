@@ -417,7 +417,7 @@ ol.tree li::before{width:10px}
 .ab-card p,.ab-why p,.ab-step p{margin:8px 0 0;font-size:15px;line-height:1.6;color:var(--muted)}
 .ab-ic{width:46px;height:46px;border-radius:50%;background:var(--navy);color:var(--gold);display:inline-flex;align-items:center;justify-content:center;flex:none;margin-bottom:14px}
 .ab-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
-.ab-step{display:flex;gap:18px;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:22px}
+.ab-step{display:flex;gap:18px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
 .ab-step-n{flex:none;width:52px;height:52px;border-radius:14px;background:var(--gold);color:var(--navy);font:700 20px/52px 'Space Grotesk',sans-serif;text-align:center}
 .ab-whys{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
 .ab-why{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}
