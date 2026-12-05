@@ -553,3 +553,11 @@ ol.tree li::before{width:10px}
 /* Ordering process: proper top/bottom space inside the navy section */
 #process > .wrap{padding-top:88px;padding-bottom:96px}
 @media (max-width:700px){#process > .wrap{padding-top:64px;padding-bottom:64px}}
+
+/* Header: keep the logo full size; tighten menu on mid-size screens for the longer labels */
+.logo{flex:none}
+@media (min-width:901px) and (max-width:1240px){.nav{gap:12px;font-size:14px}.dd-btn{width:22px}.header-cta{padding:0 16px;font-size:14px}.site-header .wrap{padding-left:20px;padding-right:20px}}
+@media (min-width:901px) and (max-width:1060px){.logo img{height:40px}.nav{gap:9px;font-size:13.5px}}
+@media (min-width:901px) and (max-width:1100px){.header-cta{display:none}}
+/* Mid-size screens: Boys/Girls winter & summer lists stack in one column so they stay on screen */
+@media (min-width:901px) and (max-width:1240px){.dd-mega{flex-direction:column!important}.dd-mega .dd-col{min-width:0}}
