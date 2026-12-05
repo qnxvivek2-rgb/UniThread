@@ -513,6 +513,7 @@ ol.tree li::before{width:10px}
 
 /* Brochures page */
 .bro-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.bro-grid:has(> .bro-card:only-child){max-width:420px}
 .bro-card{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .bro-cover{display:flex;align-items:center;justify-content:center;background:var(--sand);height:360px;padding:22px}
 .bro-cover img{max-height:100%;width:auto;box-shadow:0 14px 30px rgba(15,30,61,.25);border-radius:6px;transition:transform .3s}
