@@ -561,8 +561,3 @@ ol.tree li::before{width:10px}
 @media (min-width:901px) and (max-width:1100px){.header-cta{display:none}}
 /* Mid-size screens: Boys/Girls winter & summer lists stack in one column so they stay on screen */
 @media (min-width:901px) and (max-width:1240px){.dd-mega{flex-direction:column!important}.dd-mega .dd-col{min-width:0}}
-
-/* New logo with tagline */
-.logo img{height:54px;width:auto}
-@media (max-width:900px){.logo img{height:48px}}
-.foot-logo img{height:52px}
